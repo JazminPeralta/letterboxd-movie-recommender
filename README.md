@@ -1,5 +1,3 @@
-# letterboxd-movie-recommender
-A Python-based personalized movie recommendation system that analyzes Letterboxd viewing histories and uses OpenAI and TMDB movie metadata to generate the user's top 3 movie recommendations.
 # Letterboxd Movie Recommender
 
 A personalized movie recommendation system that analyzes a user's Letterboxd history to suggest their top 3 movies.
