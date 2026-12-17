@@ -4,6 +4,15 @@ A Python-based personalized movie recommendation system that analyzes Letterboxd
 
 A personalized movie recommendation system that analyzes a user's Letterboxd history to suggest their top 3 movies.
 
+## Table of Contents
+
+1. [How It Works](#how-it-works)
+2. [Requirements](#requirements)
+3. [Setup Instructions](#setup-instructions)
+4. [Testing](#testing)
+5. [Project Files](#project-files)
+6. [Data Source](#data-source)
+
 ## How It Works
 
 The program collects a user's watched movies, ratings, and likes from their Letterboxd RSS feed. OpenAI retrieves additional movie information, which is then analyzed to identify preferences across genres, actors, directors, release decades, languages, and runtimes.
