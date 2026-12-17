@@ -1,3 +1,5 @@
+<img width="1672" height="941" alt="Letterboxd Movie Recommender Poster" src="https://github.com/user-attachments/assets/c4811b8c-4b72-4dba-a299-6954ea0c4538" />
+
 # Letterboxd Movie Recommender
 
 A personalized movie recommendation system that analyzes a user's Letterboxd history to suggest their top 3 movies.
